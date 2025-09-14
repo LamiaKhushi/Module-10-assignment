@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 10 Project</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      color: #333;
+    }
+
+    header, footer {
+      background: #0d6efd;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    footer p {
+      font-size: 14px;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 20px auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 0 15px;
+    }
+
+    .box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width:600px) {
+      main { grid-template-columns: 1fr; }
+      header h1 { font-size: 20px; }
+      .box { font-size: 16px; padding: 20px; }
+    }
+
+    @media (min-width:601px) and (max-width:767px) {
+      main { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (min-width:768px) and (max-width:991px) {
+      main { grid-template-columns: 1fr 1fr 1fr; }
+    }
+
+    @media (min-width:992px) and (max-width:1199px) {
+      main { grid-template-columns: 1fr 1fr 1fr 1fr; }
+    }
+
+    @media (min-width:1200px) {
+      main { grid-template-columns: 1fr 1fr 1fr 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Responsive Layout - Module 10</h1>
+  </header>
+
+  <main>
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <div class="box">Box 4</div>
+    <div class="box">Box 5</div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Module 10 Project. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
+
